@@ -1,0 +1,213 @@
+text,label
+"This movie was absolutely fantastic and entertaining!",positive
+"I had a terrible experience at this restaurant.",negative
+"The product quality exceeded my expectations.",positive
+"Worst purchase I've ever made, complete waste of money.",negative
+"Brilliant performance by the entire cast!",positive
+"Very disappointing and not worth the price.",negative
+"I love this book, couldn't put it down!",positive
+"The service was slow and the staff was rude.",negative
+"Amazing quality and fast shipping!",positive
+"This is garbage, don't waste your time.",negative
+"Excellent customer support and great product.",positive
+"I regret buying this, total disappointment.",negative
+"Highly recommend this to everyone!",positive
+"Poor quality and broke after one use.",negative
+"Best decision I ever made, love it!",positive
+"Awful experience, will never come back.",negative
+"Outstanding features and easy to use.",positive
+"This is the worst thing I've encountered.",negative
+"Fantastic value for money!",positive
+"Completely useless and overpriced.",negative
+"I'm so happy with this purchase.",positive
+"Terrible quality, fell apart immediately.",negative
+"Exceeded all my expectations!",positive
+"Do not buy this, it's a scam.",negative
+"Wonderful experience from start to finish.",positive
+"Horrible service and terrible attitude.",negative
+"This is exactly what I needed!",positive
+"Waste of money and time.",negative
+"Absolutely love everything about it!",positive
+"Very bad quality, not recommended.",negative
+"Great product, works perfectly!",positive
+"This is junk, avoid at all costs.",negative
+"I'm very satisfied with my purchase.",positive
+"Disappointing and not as advertised.",negative
+"Incredible quality and attention to detail.",positive
+"Poor construction and broke easily.",negative
+"Best purchase of the year!",positive
+"Completely dissatisfied with everything.",negative
+"Superb quality and excellent design.",positive
+"This is the worst experience ever.",negative
+"Love the features and functionality!",positive
+"Bad product, does not work properly.",negative
+"Highly impressed with the results!",positive
+"Total disappointment, would not recommend.",negative
+"Perfect for my needs, very happy!",positive
+"Awful quality and terrible design.",negative
+"Brilliant concept and great execution!",positive
+"This is horrible, complete failure.",negative
+"Exceptional service and quality product.",positive
+"Very poor experience overall.",negative
+"I couldn't be happier with this!",positive
+"This is trash, don't believe the reviews.",negative
+"Amazing results and great value!",positive
+"Worst service I've ever experienced.",negative
+"This is phenomenal, highly recommend!",positive
+"Terrible purchase, regret it completely.",negative
+"Outstanding quality and performance!",positive
+"This is awful, avoid it.",negative
+"Love it, works like a charm!",positive
+"Very disappointed with the quality.",negative
+"Excellent product, worth every penny!",positive
+"This is bad, not worth it.",negative
+"Fantastic experience, will buy again!",positive
+"Poor service and low quality.",negative
+"This is wonderful, exceeded expectations!",positive
+"Horrible product, waste of money.",negative
+"Great quality and fast delivery!",positive
+"This is terrible, don't get it.",negative
+"I'm thrilled with this purchase!",positive
+"Very bad, not recommended at all.",negative
+"Superb product and excellent service!",positive
+"This is junk, complete disappointment.",negative
+"Love everything about this product!",positive
+"Awful experience from beginning to end.",negative
+"Best thing I've bought in years!",positive
+"This is the worst, total failure.",negative
+"Incredible value and amazing quality!",positive
+"Poor quality and broke immediately.",negative
+"Perfect product, exactly as described!",positive
+"This is garbage, don't waste money.",negative
+"Wonderful purchase, very satisfied!",positive
+"Terrible quality and bad design.",negative
+"Absolutely fantastic, love it!",positive
+"This is horrible, avoid at all costs.",negative
+"Great features and easy to use!",positive
+"Very disappointing, not worth it.",negative
+"This is amazing, highly recommend!",positive
+"Awful product, complete waste.",negative
+"Excellent quality and great price!",positive
+"This is bad, don't buy it.",negative
+"Love this, best purchase ever!",positive
+"Terrible experience, very unhappy.",negative
+"Outstanding product, very impressed!",positive
+"This is trash, total disappointment.",negative
+"Brilliant product and great service!",positive
+"Horrible quality and poor design.",negative
+"This is perfect, exactly what I wanted!",positive
+"Worst thing ever, complete failure.",negative
+"Amazing product, works wonderfully!",positive
+"Very poor quality, not recommended.",negative
+"Fantastic purchase, very happy!",positive
+"This is awful, don't get it.",negative
+"The food was delicious and the atmosphere was perfect.",positive
+"Long wait times and cold food, not acceptable.",negative
+"This software is intuitive and powerful.",positive
+"Buggy interface and constant crashes, frustrating.",negative
+"The concert was incredible, best night ever!",positive
+"Sound quality was terrible and too crowded.",negative
+"Clean hotel room and friendly staff.",positive
+"Dirty room and unhelpful reception desk.",negative
+"The course was informative and well-structured.",positive
+"Boring lectures and outdated material.",negative
+"Fast response time and professional service.",positive
+"Ignored my complaints and was very rude.",negative
+"The car runs smoothly and looks great.",positive
+"Constant mechanical issues and poor fuel economy.",negative
+"Beautiful scenery and relaxing environment.",positive
+"Noisy location and uncomfortable beds.",negative
+"The app is user-friendly and feature-rich.",positive
+"Confusing navigation and missing features.",negative
+"Prompt delivery and item was well-packaged.",positive
+"Package arrived damaged and late.",negative
+"The book was engaging and thought-provoking.",positive
+"Poorly written with a predictable plot.",negative
+"Comfortable seating and excellent sound system.",positive
+"Uncomfortable chairs and poor screen visibility.",negative
+"The workout was challenging but rewarding.",positive
+"Too difficult and the instructor was unprepared.",negative
+"Fresh ingredients and creative menu options.",positive
+"Stale food and limited vegetarian choices.",negative
+"The website is fast and easy to navigate.",positive
+"Slow loading times and broken links everywhere.",negative
+"Knowledgeable staff and great product selection.",positive
+"Unhelpful employees and limited inventory.",negative
+"The vacation was relaxing and memorable.",positive
+"Stressful trip with constant problems.",negative
+"Smooth transaction and fair pricing.",positive
+"Hidden fees and complicated checkout process.",negative
+"The presentation was clear and engaging.",positive
+"Confusing slides and monotone delivery.",negative
+"Reliable performance and long battery life.",positive
+"Frequent crashes and dies quickly.",negative
+"The garden is beautiful and well-maintained.",positive
+"Overgrown weeds and neglected appearance.",negative
+"Great amenities and convenient location.",positive
+"Few facilities and far from everything.",negative
+"The show was entertaining and funny.",positive
+"Boring performance and poor acting.",negative
+"Quick resolution and friendly support team.",positive
+"No response and unhelpful when reached.",negative
+"The fabric is soft and durable.",positive
+"Cheap material that tore after one wash.",negative
+"Inspiring message and beautiful cinematography.",positive
+"Depressing story and poor visual quality.",negative
+"The tour guide was knowledgeable and enthusiastic.",positive
+"Guide was boring and skipped important sites.",negative
+"Spacious rooms and modern facilities.",positive
+"Cramped space and outdated equipment.",negative
+"The class was fun and I learned a lot.",positive
+"Waste of time with no practical value.",negative
+"Impressive graphics and engaging gameplay.",positive
+"Terrible graphics and repetitive missions.",negative
+"The massage was relaxing and therapeutic.",positive
+"Painful experience and unprofessional masseuse.",negative
+"Friendly neighborhood and safe environment.",positive
+"Dangerous area with constant noise.",negative
+"The recipe was easy to follow and tasted amazing.",positive
+"Confusing instructions and bland results.",negative
+"Efficient checkout and helpful cashier.",positive
+"Long lines and rude service.",negative
+"The museum was fascinating and educational.",positive
+"Boring exhibits and poor organization.",negative
+"Comfortable fit and stylish design.",positive
+"Tight fit and looks cheap.",negative
+"The event was well-organized and enjoyable.",positive
+"Chaotic planning and disappointing outcome.",negative
+"Clear instructions and quality components.",positive
+"Missing pieces and unclear manual.",negative
+"The cafe has great coffee and cozy atmosphere.",positive
+"Burnt coffee and uncomfortable seating.",negative
+"Professional team and impressive results.",positive
+"Unprofessional behavior and poor outcomes.",negative
+"The phone has excellent camera quality.",positive
+"Blurry photos and slow processor.",negative
+"Motivating coach and effective program.",positive
+"Demotivating approach and no results.",negative
+"The park is clean and family-friendly.",positive
+"Littered grounds and unsafe playground.",negative
+"Reliable service and competitive prices.",positive
+"Unreliable and overpriced service.",negative
+"The dessert was heavenly and beautifully presented.",positive
+"Tasteless and looked unappetizing.",negative
+"Smart investment and great returns.",positive
+"Lost money and poor advice.",negative
+"The trail was scenic and well-marked.",positive
+"Dangerous path and no signage.",negative
+"Fast internet and modern workspace.",positive
+"Slow connection and uncomfortable desk.",negative
+"The seminar was insightful and relevant.",positive
+"Irrelevant content and waste of time.",negative
+"Warm welcome and accommodating host.",positive
+"Cold reception and inflexible policies.",negative
+"The game was exciting and competitive.",positive
+"Boring match and one-sided competition.",negative
+"Fresh flowers and beautiful arrangement.",positive
+"Wilted flowers and sloppy presentation.",negative
+"The platform is secure and reliable.",positive
+"Security issues and frequent downtime.",negative
+"Helpful tutorial and clear examples.",positive
+"Confusing guide and no examples.",negative
+"The experience was unforgettable and magical.",positive
+"Forgettable and disappointing overall.",negative
